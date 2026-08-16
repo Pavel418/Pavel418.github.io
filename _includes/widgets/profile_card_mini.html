@@ -13,7 +13,7 @@
       </div>
 
       <div class="profile-links">
-        <a href="mailto:{{ site.data.profile.email | encode_email }}"><i class="fas fa-envelope"></i><span>Email</span></a>
+        <a href="mailto:{{ site.data.profile.email }}"><i class="fas fa-envelope"></i><span>Email</span></a>
         {% if site.data.profile.github %}
         <a target="_blank" rel="me noopener noreferrer" href="https://github.com/{{ site.data.profile.github }}"><i class="fab fa-github"></i><span>GitHub</span></a>
         {% endif %}
