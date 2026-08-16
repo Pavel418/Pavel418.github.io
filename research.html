@@ -2,6 +2,8 @@
 layout: default
 title: Research
 navbar_title: Research
+permalink: /research/
+description: "Research publication and selected public work by Pavel Kuznetsov."
 ---
 
 <div class="research-page">
@@ -12,7 +14,7 @@ navbar_title: Research
   </header>
 
   <section class="content-section research-wide">
-    <div class="section-kicker">Publication</div>
+    <h2 class="section-kicker">Publication</h2>
     {% assign pubs = site.publications | sort: "date" | reverse %}
     {% for item in pubs %}
       {% include widgets/publication_item.html item=item %}
@@ -20,18 +22,7 @@ navbar_title: Research
   </section>
 
   <section class="content-section research-wide">
-    <div class="section-kicker">Selected project</div>
-    {% assign project = site.data.profile.selected_project %}
-    <a class="project-feature" href="{{ project.url }}" target="_blank">
-      <div class="project-image-wrap">
-        <img src="{{ project.image | relative_url }}" alt="Satellite detection results" class="project-image">
-      </div>
-      <div class="project-body">
-        <div class="project-type">Computer vision / remote sensing</div>
-        <h2>{{ project.title }}</h2>
-        <p>{{ project.description }}</p>
-        <span class="project-link">View repository <i class="fas fa-arrow-up-right-from-square"></i></span>
-      </div>
-    </a>
+    <h2 class="section-kicker">Selected project</h2>
+    {% include widgets/project_feature.html %}
   </section>
 </div>
