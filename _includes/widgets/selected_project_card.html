@@ -1,0 +1,15 @@
+{% assign project = site.data.profile.selected_project %}
+<section class="content-section">
+  <div class="section-kicker">03 / Selected work</div>
+  <a class="project-feature" href="{{ project.url }}" target="_blank">
+    <div class="project-image-wrap">
+      <img src="{{ project.image | relative_url }}" alt="Satellite detection results" class="project-image">
+    </div>
+    <div class="project-body">
+      <div class="project-type">Computer vision / remote sensing</div>
+      <h2>{{ project.title }}</h2>
+      <p>{{ project.description }}</p>
+      <span class="project-link">View repository <i class="fas fa-arrow-up-right-from-square"></i></span>
+    </div>
+  </a>
+</section>

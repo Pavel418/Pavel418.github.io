@@ -1,0 +1,14 @@
+<section class="content-section">
+  <div class="section-kicker">04 / Education</div>
+  <div class="education-list">
+    {% for item in site.data.profile.education %}
+    <div class="education-row">
+      <div>
+        <h3>{{ item.name }}</h3>
+        <div class="section-meta">{{ item.position }}</div>
+      </div>
+      <div class="section-date">{{ item.date }}</div>
+    </div>
+    {% endfor %}
+  </div>
+</section>

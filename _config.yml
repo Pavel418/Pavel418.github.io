@@ -1,0 +1,10 @@
+baseurl: ""
+url: "https://pavel418.github.io"
+
+markdown: kramdown
+plugins:
+  - jekyll-email-protect
+
+collections:
+  publications:
+    output: false
