@@ -2,19 +2,16 @@
 layout: default
 title: Research
 navbar_title: Research
-permalink: /research/
-description: "Research publication and selected public work by Pavel Kuznetsov."
 ---
 
 <div class="research-page">
   <header class="research-header">
-    <div class="section-kicker">Research</div>
-    <h1>Paper and selected work</h1>
-    <p>I keep this page short on purpose. It contains work that is public and useful to look through in more detail.</p>
+    <div class="section-kicker">Papers &amp; projects</div>
+    <h1>Research</h1>
   </header>
 
   <section class="content-section research-wide">
-    <h2 class="section-kicker">Publication</h2>
+    <div class="section-kicker">Publication</div>
     {% assign pubs = site.publications | sort: "date" | reverse %}
     {% for item in pubs %}
       {% include widgets/publication_item.html item=item %}
@@ -22,7 +19,18 @@ description: "Research publication and selected public work by Pavel Kuznetsov."
   </section>
 
   <section class="content-section research-wide">
-    <h2 class="section-kicker">Selected project</h2>
-    {% include widgets/project_feature.html %}
+    <div class="section-kicker">Selected project</div>
+    {% assign project = site.data.profile.selected_project %}
+    <a class="project-feature" href="{{ project.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ project.title }} on GitHub">
+      <div class="project-image-wrap">
+        <img src="{{ project.image | relative_url }}" alt="Satellite imagery with detection overlays from the {{ project.title }} project" class="project-image" loading="lazy" width="728" height="608">
+      </div>
+      <div class="project-body">
+        <div class="project-type">Computer vision / remote sensing</div>
+        <h2>{{ project.title }}</h2>
+        <p>{{ project.description }}</p>
+        <span class="project-link">View repository <i class="fas fa-arrow-up-right-from-square"></i></span>
+      </div>
+    </a>
   </section>
 </div>

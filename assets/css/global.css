@@ -69,7 +69,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .profile-portrait {
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 8 / 9;
   object-fit: cover;
   display: block;
 }
@@ -250,7 +250,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .project-image-wrap {
-  min-height: 260px;
+  min-height: 250px;
   background: #172c33;
   overflow: hidden;
 }
@@ -259,6 +259,7 @@ h1, h2, h3, h4, h5, h6 {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
   display: block;
   transition: transform 350ms ease;
 }
@@ -279,6 +280,7 @@ h1, h2, h3, h4, h5, h6 {
   margin-bottom: 0.7rem;
 }
 
+.project-body h2,
 .project-body h3 {
   font-family: "Newsreader", serif;
   font-size: 1.65rem;
@@ -300,8 +302,7 @@ h1, h2, h3, h4, h5, h6 {
 .education-row:last-child { padding-bottom: 0; }
 
 .research-page { max-width: 900px; margin: 0 auto; }
-.research-header { padding: 3.25rem 0 2rem; }
-.research-header p { max-width: 620px; }
+.research-header { padding: 3.25rem 0 1.6rem; }
 .research-wide { padding: 2.2rem; }
 
 .site-footer {

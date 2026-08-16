@@ -2,7 +2,6 @@
 layout: default
 title: Home
 navbar_title: Home
-description: "Personal academic homepage of Pavel Kuznetsov, MRes AI & ML student at Imperial College London."
 ---
 
 <div class="row site-grid">
@@ -15,7 +14,7 @@ description: "Personal academic homepage of Pavel Kuznetsov, MRes AI & ML studen
     {% include widgets/current_work_card.html %}
 
     <section class="content-section">
-      <h2 class="section-kicker">02 / Research</h2>
+      <div class="section-kicker">02 / Research</div>
       {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
       {% for item in pubs %}
         {% include widgets/publication_item.html item=item %}
