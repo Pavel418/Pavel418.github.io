@@ -18,7 +18,7 @@ short_bio: >-
   </p>
   <p>
     My work so far has moved between NLP, retrieval, document understanding, multimodal models, computer vision, and ML systems.
-    I haven't narrowed that down to one research area yet. I'm using the MRes to figure out which problems I want to stay with for longer.
+    I'm using the MRes to explore these areas more deeply and work out which problems I want to keep pursuing.
   </p>
 
 portrait_url: /assets/images/photos/pavel.jpg
@@ -44,4 +44,4 @@ selected_project:
   url: https://github.com/Pavel418/runaway-satellite-detection
   image: /assets/images/projects/satellite-runway.jpeg
   description: >-
-    Detection and segmentation experiments on satellite imagery, including data curation, augmentation, and false-positive analysis.
+    Detection and segmentation of runways in satellite imagery, with work on data curation, augmentation, and false-positive analysis.

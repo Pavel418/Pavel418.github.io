@@ -232,7 +232,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .project-feature {
   display: grid;
-  grid-template-columns: minmax(220px, 0.9fr) 1.1fr;
+  grid-template-columns: minmax(260px, 1.05fr) 0.95fr;
   overflow: hidden;
   color: inherit;
   border: 1px solid var(--line);
@@ -248,7 +248,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .project-image-wrap {
-  min-height: 220px;
+  min-height: 245px;
   background: #172c33;
   overflow: hidden;
 }
@@ -264,7 +264,7 @@ h1, h2, h3, h4, h5, h6 {
 .project-feature:hover .project-image { transform: scale(1.025); }
 
 .project-body {
-  padding: 1.45rem 1.55rem;
+  padding: 1.75rem 1.85rem;
   align-self: center;
 }
 
@@ -274,7 +274,7 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.08em;
-  margin-bottom: 0.55rem;
+  margin-bottom: 0.7rem;
 }
 
 .project-body h2 {
@@ -282,13 +282,14 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 1.65rem;
   font-weight: 600;
   letter-spacing: -0.02em;
-  margin-bottom: 0.55rem;
+  margin-bottom: 0.7rem;
 }
 
 .project-body p {
   color: var(--muted);
   font-size: 0.92rem;
-  margin-bottom: 0.8rem;
+  margin-bottom: 1rem;
+  line-height: 1.6;
 }
 
 .education-list { margin-top: -0.3rem; }
