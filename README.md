@@ -17,7 +17,7 @@ The site is configured for `Pavel418.github.io`, so `baseurl` is intentionally e
 - Navigation: `_data/navigation.yml`
 - Publication entries: `_publications/`
 - Homepage layout: `index.html`
-- Research page: `research.html`
+- Research page: `research/index.html`
 - Styling: `assets/css/global.css`
 
 The CV link will be added later.

@@ -4,17 +4,17 @@ title: Home
 navbar_title: Home
 ---
 
-<div class="row site-grid">
-  <aside class="col-lg-4 col-md-4 profile-column">
+<div class="site-layout">
+  <aside aria-label="Profile">
     {% include widgets/profile_card_mini.html %}
   </aside>
 
-  <main class="col-lg-8 col-md-8 main-column">
+  <main id="main-content">
     {% include widgets/profile_card_bio_only.html %}
     {% include widgets/current_work_card.html %}
 
-    <section class="content-section">
-      <div class="section-kicker">02 / Research</div>
+    <section class="content-section" aria-labelledby="research-heading">
+      <h2 class="section-kicker" id="research-heading">02 / Research</h2>
       {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
       {% for item in pubs %}
         {% include widgets/publication_item.html item=item %}

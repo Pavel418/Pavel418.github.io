@@ -2,14 +2,16 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{{ page.description | default: site.description }}">
   <meta name="author" content="{{ site.data.profile.primary_name }}">
   <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#f5f1eb">
   <title>{% if page.navbar_title == "Home" %}{{ site.data.profile.primary_name }}{% else %}{{ page.title }} - {{ site.data.profile.navbar_name }}{% endif %}</title>
 
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
   <link rel="author" href="{{ site.url }}/">
+  <link rel="preload" as="image" href="{{ site.data.profile.portrait_url | relative_url }}" fetchpriority="high">
 
   <meta property="og:site_name" content="{{ site.data.profile.primary_name }}">
   <meta property="og:title" content="{% if page.navbar_title == 'Home' %}{{ site.data.profile.primary_name }}{% else %}{{ page.title }} - {{ site.data.profile.primary_name }}{% endif %}">
@@ -17,6 +19,8 @@
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta property="og:image" content="{{ site.url }}{{ site.data.profile.portrait_url }}">
   <meta property="og:image:alt" content="Portrait of {{ site.data.profile.primary_name }}">
+  <meta property="og:image:width" content="960">
+  <meta property="og:image:height" content="640">
   <meta property="og:type" content="{% if page.navbar_title == 'Home' %}profile{% else %}website{% endif %}">
   {% if page.navbar_title == "Home" %}
   <meta property="profile:first_name" content="Pavel">
@@ -29,22 +33,17 @@
 
   {% include structured_data.html %}
 
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/global.css' | relative_url }}">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   {% include navbar.html %}
-  <div class="container-lg page-shell">
+  <div class="site-container page-shell">
     {{ content }}
   </div>
   {% include footer.html %}
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/js/bootstrap.min.js"></script>
 </body>
 </html>

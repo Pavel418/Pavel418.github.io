@@ -1,7 +1,7 @@
-<div class="profile-sticky sticky-top">
+<div class="profile-sticky">
   <div class="profile-shell">
     {% if site.data.profile.portrait_url %}
-    <img src="{{ site.data.profile.portrait_url | relative_url }}" class="profile-portrait" alt="Portrait of {{ site.data.profile.primary_name }}" width="640" height="720" fetchpriority="high">
+    <img src="{{ site.data.profile.portrait_url | relative_url }}" class="profile-portrait" alt="Portrait of {{ site.data.profile.primary_name }}" width="960" height="640" fetchpriority="high">
     {% endif %}
 
     <div class="profile-copy">
@@ -12,13 +12,13 @@
         {% endfor %}
       </div>
 
-      <div class="profile-links">
-        <a href="mailto:{{ site.data.profile.email }}"><i class="fas fa-envelope"></i><span>Email</span></a>
+      <div class="profile-links" aria-label="Profile links">
+        <a href="mailto:{{ site.data.profile.email }}">Email</a>
         {% if site.data.profile.github %}
-        <a target="_blank" rel="me noopener noreferrer" href="https://github.com/{{ site.data.profile.github }}"><i class="fab fa-github"></i><span>GitHub</span></a>
+        <a rel="me" href="https://github.com/{{ site.data.profile.github }}">GitHub</a>
         {% endif %}
         {% if site.data.profile.linkedin %}
-        <a target="_blank" rel="me noopener noreferrer" href="https://www.linkedin.com/in/{{ site.data.profile.linkedin }}"><i class="fab fa-linkedin"></i><span>LinkedIn</span></a>
+        <a rel="me" href="https://www.linkedin.com/in/{{ site.data.profile.linkedin }}">LinkedIn</a>
         {% endif %}
       </div>
     </div>

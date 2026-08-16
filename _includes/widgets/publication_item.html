@@ -2,7 +2,7 @@
 <article class="publication-clean" aria-labelledby="publication-{{ item.title | slugify }}">
   <div class="publication-marker" aria-hidden="true">PAPER</div>
   <div class="publication-main">
-    <h3 id="publication-{{ item.title | slugify }}">{{ item.title }}</h3>
+    <h3 id="publication-{{ item.title | slugify }}">{{ item.title | replace: "Top-k", "Top&#8209;k" }}</h3>
     <div class="publication-authors">{% include widgets/author_list.html authors=item.authors %}</div>
     <p>{{ item.abstract }}</p>
     <div class="publication-links">
