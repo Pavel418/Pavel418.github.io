@@ -1,7 +1,7 @@
 <div class="profile-sticky">
   <div class="profile-shell">
     {% if site.data.profile.portrait_url %}
-    <img src="{{ site.data.profile.portrait_url | relative_url }}" class="profile-portrait" alt="Portrait of {{ site.data.profile.primary_name }}" width="960" height="640" fetchpriority="high">
+    <img src="{{ site.data.profile.portrait_url | relative_url }}" class="profile-portrait" alt="Portrait of {{ site.data.profile.primary_name }}" width="660" height="440" fetchpriority="high" decoding="async">
     {% endif %}
 
     <div class="profile-copy">
