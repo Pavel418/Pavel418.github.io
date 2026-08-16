@@ -1,27 +1,198 @@
----
-layout: default
-title: Home
-navbar_title: Home
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal academic homepage of Pavel Kuznetsov, MRes AI & ML student at Imperial College London.">
+  <meta name="author" content="Pavel Kuznetsov">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#f5f1eb">
+  <title>Pavel Kuznetsov</title>
+  <link rel="canonical" href="https://pavel418.github.io/">
+  <link rel="preload" as="image" href="/assets/images/photos/pavel.jpg" fetchpriority="high">
+  <meta property="og:site_name" content="Pavel Kuznetsov">
+  <meta property="og:title" content="Pavel Kuznetsov">
+  <meta property="og:description" content="Personal academic homepage of Pavel Kuznetsov, MRes AI & ML student at Imperial College London.">
+  <meta property="og:url" content="https://pavel418.github.io/">
+  <meta property="og:image" content="https://pavel418.github.io/assets/images/photos/pavel.jpg">
+  <meta property="og:image:alt" content="Portrait of Pavel Kuznetsov">
+  <meta property="og:image:width" content="660">
+  <meta property="og:image:height" content="440">
+  <meta property="og:type" content="profile">
+  <meta property="profile:first_name" content="Pavel">
+  <meta property="profile:last_name" content="Kuznetsov">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pavel Kuznetsov">
+  <meta name="twitter:description" content="Personal academic homepage of Pavel Kuznetsov, MRes AI & ML student at Imperial College London.">
+  <meta name="twitter:image" content="https://pavel418.github.io/assets/images/photos/pavel.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://pavel418.github.io/#website",
+        "url": "https://pavel418.github.io/",
+        "name": "Pavel Kuznetsov",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://pavel418.github.io/#person",
+        "name": "Pavel Kuznetsov",
+        "url": "https://pavel418.github.io/",
+        "image": "https://pavel418.github.io/assets/images/photos/pavel.jpg",
+        "description": "MRes Artificial Intelligence and Machine Learning student at Imperial College London.",
+        "sameAs": [
+          "https://github.com/Pavel418",
+          "https://www.linkedin.com/in/pavel-kuznetsov418"
+        ],
+        "jobTitle": "Junior AI Engineer",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "National Artificial Intelligence Center"
+        },
+        "affiliation": [
+          {"@type": "CollegeOrUniversity", "name": "Imperial College London"},
+          {"@type": "Organization", "name": "National Artificial Intelligence Center"}
+        ],
+        "alumniOf": {"@type": "CollegeOrUniversity", "name": "French-Azerbaijani University (UFAZ)"}
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://pavel418.github.io/#profile-page",
+        "url": "https://pavel418.github.io/",
+        "name": "Pavel Kuznetsov - Academic Homepage",
+        "mainEntity": {"@id": "https://pavel418.github.io/#person"},
+        "isPartOf": {"@id": "https://pavel418.github.io/#website"},
+        "inLanguage": "en"
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/global.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <nav class="site-navbar" aria-label="Primary navigation">
+    <div class="site-container navbar-inner">
+      <a class="navbar-brand" href="/">Pavel Kuznetsov</a>
+      <ul class="navbar-links">
+        <li><a href="/" aria-current="page">Home</a></li>
+        <li><a href="/research/">Research</a></li>
+      </ul>
+    </div>
+  </nav>
 
-<div class="site-layout">
-  <aside aria-label="Profile">
-    {% include widgets/profile_card_mini.html %}
-  </aside>
+  <div class="site-container page-shell">
+    <div class="site-layout">
+      <aside aria-label="Profile">
+        <div class="profile-sticky">
+          <div class="profile-shell">
+            <img src="/assets/images/photos/pavel.jpg" class="profile-portrait" alt="Portrait of Pavel Kuznetsov" width="660" height="440" fetchpriority="high" decoding="async">
+            <div class="profile-copy">
+              <div class="profile-name">Pavel Kuznetsov</div>
+              <div class="profile-position">
+                <div>MRes AI &amp; ML</div>
+                <div>Imperial College London</div>
+              </div>
+              <div class="profile-links" aria-label="External profiles">
+                <a href="mailto:p.kuznetsov26@imperial.ac.uk">Email</a>
+                <a rel="me" href="https://github.com/Pavel418">GitHub</a>
+                <a rel="me" href="https://www.linkedin.com/in/pavel-kuznetsov418">LinkedIn</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
 
-  <main id="main-content">
-    {% include widgets/profile_card_bio_only.html %}
-    {% include widgets/current_work_card.html %}
+      <main id="main-content">
+        <section class="content-section first-section" aria-labelledby="about-heading">
+          <div class="section-kicker">About</div>
+          <h1 class="intro-heading" id="about-heading">About me.</h1>
+          <div class="intro-copy">
+            <p>I'm an MRes student in Artificial Intelligence and Machine Learning at Imperial College London. Before Imperial, I studied Computer Science at UFAZ and started working at the National Artificial Intelligence Center in Azerbaijan.</p>
+            <p>My work so far has moved between NLP, retrieval, document understanding, multimodal models, computer vision, and ML systems. I'm using the MRes to explore these areas more deeply and work out which problems I want to keep pursuing.</p>
+          </div>
+        </section>
 
-    <section class="content-section" aria-labelledby="research-heading">
-      <h2 class="section-kicker" id="research-heading">02 / Research</h2>
-      {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
-      {% for item in pubs %}
-        {% include widgets/publication_item.html item=item %}
-      {% endfor %}
-    </section>
+        <section class="content-section" aria-labelledby="current-work-section">
+          <h2 class="section-kicker" id="current-work-section">01 / Current work</h2>
+          <article class="work-entry" aria-labelledby="current-work-heading">
+            <div class="work-header">
+              <div>
+                <h3 id="current-work-heading">National Artificial Intelligence Center</h3>
+                <div class="section-meta">Junior AI Engineer</div>
+              </div>
+              <div class="section-date"><time datetime="2025-04">Apr 2025</time> - present</div>
+            </div>
+            <p class="section-copy">I mostly work on language and multimodal systems for Azerbaijani. Recent work has included legal retrieval and re-ranking, long-context model training, document understanding, and synthetic data generation.</p>
+          </article>
+        </section>
 
-    {% include widgets/selected_project_card.html %}
-    {% include widgets/education_card_clean.html %}
-  </main>
-</div>
+        <section class="content-section" aria-labelledby="research-section">
+          <h2 class="section-kicker" id="research-section">02 / Research</h2>
+          <article class="publication-clean" aria-labelledby="research-heading">
+            <div class="publication-marker" aria-hidden="true">PAPER</div>
+            <div class="publication-main">
+              <h3 id="research-heading">Improving ETM Topic Quality with Hard Top&#8209;k Decoder Normalization</h3>
+              <div class="publication-authors"><strong>Pavel Kuznetsov</strong>, D. Kuramshin</div>
+              <p>Hard Top-k normalization for the ETM decoder. We test whether normalizing over the full vocabulary is necessary and find that restricting the decoder can improve topic quality, mainly through better topic diversity.</p>
+              <div class="publication-links">
+                <a href="https://openreview.net/forum?id=b4QFT7cKnE">OpenReview</a>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="content-section" aria-labelledby="selected-work-heading">
+          <h2 class="section-kicker" id="selected-work-heading">03 / Selected work</h2>
+          <article class="project-card">
+            <a class="project-feature" href="https://github.com/Pavel418/runaway-satellite-detection" aria-label="Satellite Runway Detection on GitHub">
+              <div class="project-image-wrap">
+                <img src="/assets/images/projects/satellite-runway.jpeg" alt="Satellite imagery from the Satellite Runway Detection project" class="project-image" loading="lazy" width="728" height="608" decoding="async">
+              </div>
+              <div class="project-body">
+                <div class="project-type">Computer vision / remote sensing</div>
+                <h3>Satellite Runway Detection</h3>
+                <p>Detection and segmentation of runways in satellite imagery, with work on data curation, augmentation, and false-positive analysis.</p>
+                <span class="project-link">View repository ↗</span>
+              </div>
+            </a>
+          </article>
+        </section>
+
+        <section class="content-section" aria-labelledby="education-heading">
+          <h2 class="section-kicker" id="education-heading">04 / Education</h2>
+          <div class="education-list">
+            <article class="education-row">
+              <div>
+                <h3>Imperial College London</h3>
+                <div class="section-meta">MRes Artificial Intelligence and Machine Learning</div>
+              </div>
+              <div class="section-date"><time datetime="2026">2026</time> - <time datetime="2027">2027</time></div>
+            </article>
+            <article class="education-row">
+              <div>
+                <h3>French-Azerbaijani University (UFAZ)</h3>
+                <div class="section-meta">BSc Computer Science, rank 1/40</div>
+              </div>
+              <div class="section-date"><time datetime="2022">2022</time> - <time datetime="2026">2026</time></div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="site-container footer-row">
+      <span>Pavel Kuznetsov</span>
+      <span>Based on <a href="https://github.com/luost26/academic-homepage">academic-homepage</a></span>
+    </div>
+  </footer>
+</body>
+</html>

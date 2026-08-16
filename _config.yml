@@ -1,9 +1,0 @@
-title: "Pavel Kuznetsov"
-description: "Personal academic homepage of Pavel Kuznetsov, MRes AI & ML student at Imperial College London."
-baseurl: ""
-url: "https://pavel418.github.io"
-
-markdown: kramdown
-collections:
-  publications:
-    output: false

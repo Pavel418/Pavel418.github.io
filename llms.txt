@@ -1,22 +1,14 @@
----
-layout: null
-permalink: /llms.txt
----
 # Pavel Kuznetsov
 
-> Personal academic website of Pavel Kuznetsov, an MRes Artificial Intelligence and Machine Learning student at Imperial College London.
+> Personal academic website of Pavel Kuznetsov, MRes AI & ML student at Imperial College London.
 
-## Pages
+## Main pages
 
-- [Home]({{ site.url }}/): biography, current work, research, selected work, and education.
-- [Research]({{ site.url }}/research/): public research paper and selected project.
+- [Home](https://pavel418.github.io/): Biography, current work, publication, selected project, and education.
+- [Research](https://pavel418.github.io/research/): Publication and selected public technical work.
 
-## Research
-
-- [Improving ETM Topic Quality with Hard Top-k Decoder Normalization](https://openreview.net/forum?id=b4QFT7cKnE): paper by Pavel Kuznetsov and D. Kuramshin.
-- [Satellite Runway Detection](https://github.com/Pavel418/runaway-satellite-detection): selected public project.
-
-## Profiles
+## External
 
 - [GitHub](https://github.com/Pavel418)
 - [LinkedIn](https://www.linkedin.com/in/pavel-kuznetsov418)
+- [OpenReview paper](https://openreview.net/forum?id=b4QFT7cKnE)

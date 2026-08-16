@@ -1,8 +1,4 @@
----
-layout: null
-permalink: /robots.txt
----
 User-agent: *
 Allow: /
 
-Sitemap: {{ site.url }}/sitemap.xml
+Sitemap: https://pavel418.github.io/sitemap.xml
