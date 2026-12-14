@@ -313,10 +313,12 @@ h1, h2, h3, h4, h5, h6 {
 .section-meta { margin-top: 0.18rem; }
 .section-date { white-space: nowrap; padding-top: 0.14rem; }
 .section-copy { margin: 1rem 0 0; }
+.row-copy { margin: 0.55rem 0 0; max-width: var(--measure); }
+.work-entry + .work-entry { margin-top: 1.6rem; padding-top: 1.6rem; border-top: 1px solid var(--line); }
 
 .publication-clean {
   display: grid;
-  grid-template-columns: 76px minmax(0, 1fr);
+  grid-template-columns: max-content minmax(0, 1fr);
   gap: 1.15rem;
   align-items: start;
 }

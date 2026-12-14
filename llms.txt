@@ -4,11 +4,10 @@
 
 ## Main pages
 
-- [Home](https://pavel418.github.io/): Biography, current work, publication, selected project, and education.
-- [Research](https://pavel418.github.io/research/): Publication and selected public technical work.
-
+- [Home](https://pavel418.github.io/): Biography, research manuscript, selected project, experience, education, honors, and mentoring.
+- [Research](https://pavel418.github.io/research/): Manuscript and selected public technical work.
 ## External
 
 - [GitHub](https://github.com/Pavel418)
 - [LinkedIn](https://www.linkedin.com/in/pavel-kuznetsov418)
-- [OpenReview paper](https://openreview.net/forum?id=b4QFT7cKnE)
+- [OpenReview manuscript](https://openreview.net/forum?id=b4QFT7cKnE)

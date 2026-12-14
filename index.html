@@ -47,16 +47,15 @@
           "https://github.com/Pavel418",
           "https://www.linkedin.com/in/pavel-kuznetsov418"
         ],
-        "jobTitle": "Junior AI Engineer",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "National Artificial Intelligence Center"
-        },
+        "jobTitle": "MRes Student in Artificial Intelligence and Machine Learning",
         "affiliation": [
           {"@type": "CollegeOrUniversity", "name": "Imperial College London"},
           {"@type": "Organization", "name": "National Artificial Intelligence Center"}
         ],
-        "alumniOf": {"@type": "CollegeOrUniversity", "name": "French-Azerbaijani University (UFAZ)"}
+        "alumniOf": [
+          {"@type": "CollegeOrUniversity", "name": "French-Azerbaijani University (UFAZ)"},
+          {"@type": "CollegeOrUniversity", "name": "University of Strasbourg"}
+        ]
       },
       {
         "@type": "ProfilePage",
@@ -100,8 +99,7 @@
                 <div>Imperial College London</div>
               </div>
               <div class="profile-links" aria-label="External profiles">
-                <a href="mailto:p.kuznetsov26@imperial.ac.uk">Email</a>
-                <a rel="me" href="https://github.com/Pavel418">GitHub</a>
+                <a href="mailto:p.kuznetsov26@imperial.ac.uk">Email</a>                <a rel="me" href="https://github.com/Pavel418">GitHub</a>
                 <a rel="me" href="https://www.linkedin.com/in/pavel-kuznetsov418">LinkedIn</a>
               </div>
             </div>
@@ -114,42 +112,28 @@
           <div class="section-kicker">About</div>
           <h1 class="intro-heading" id="about-heading">About me.</h1>
           <div class="intro-copy">
-            <p>I'm an MRes student in Artificial Intelligence and Machine Learning at Imperial College London. Before Imperial, I studied Computer Science at UFAZ and started working at the National Artificial Intelligence Center in Azerbaijan.</p>
-            <p>My work so far has moved between NLP, retrieval, document understanding, multimodal models, computer vision, and ML systems. I'm using the MRes to explore these areas more deeply and work out which problems I want to keep pursuing.</p>
+            <p>I'm an MRes student in Artificial Intelligence and Machine Learning at Imperial College London, working with Dr Amir Bar.</p>
+            <p>Before Imperial, I studied Computer Science at the French-Azerbaijani University (UFAZ), a dual degree with the University of Strasbourg. I also spent a semester at the ICube Laboratory in Strasbourg. In 2025 I joined Azerbaijan's National Artificial Intelligence Center, where I have worked on language and document systems for Azerbaijani.</p>
           </div>
         </section>
 
-        <section class="content-section" aria-labelledby="current-work-section">
-          <h2 class="section-kicker" id="current-work-section">01 / Current work</h2>
-          <article class="work-entry" aria-labelledby="current-work-heading">
-            <div class="work-header">
-              <div>
-                <h3 id="current-work-heading">National Artificial Intelligence Center</h3>
-                <div class="section-meta">Junior AI Engineer</div>
-              </div>
-              <div class="section-date"><time datetime="2025-04">Apr 2025</time> - present</div>
-            </div>
-            <p class="section-copy">I mostly work on language and multimodal systems for Azerbaijani. Recent work has included legal retrieval and re-ranking, long-context model training, document understanding, and synthetic data generation.</p>
-          </article>
-        </section>
-
         <section class="content-section" aria-labelledby="research-section">
-          <h2 class="section-kicker" id="research-section">02 / Research</h2>
+          <h2 class="section-kicker" id="research-section">01 / Research</h2>
           <article class="publication-clean" aria-labelledby="research-heading">
-            <div class="publication-marker" aria-hidden="true">PAPER</div>
+            <div class="publication-marker" aria-hidden="true">MANUSCRIPT</div>
             <div class="publication-main">
               <h3 id="research-heading">Improving ETM Topic Quality with Hard Top&#8209;k Decoder Normalization</h3>
               <div class="publication-authors"><strong>Pavel Kuznetsov</strong>, D. Kuramshin</div>
               <p>Hard Top-k normalization for the ETM decoder. We test whether normalizing over the full vocabulary is necessary and find that restricting the decoder can improve topic quality, mainly through better topic diversity.</p>
               <div class="publication-links">
-                <a href="https://openreview.net/forum?id=b4QFT7cKnE">OpenReview</a>
+                <a href="https://openreview.net/forum?id=b4QFT7cKnE">Manuscript on OpenReview</a>
               </div>
             </div>
           </article>
         </section>
 
         <section class="content-section" aria-labelledby="selected-work-heading">
-          <h2 class="section-kicker" id="selected-work-heading">03 / Selected work</h2>
+          <h2 class="section-kicker" id="selected-work-heading">02 / Selected work</h2>
           <article class="project-card">
             <a class="project-feature" href="https://github.com/Pavel418/runaway-satellite-detection" aria-label="Satellite Runway Detection on GitHub">
               <div class="project-image-wrap">
@@ -162,6 +146,30 @@
                 <span class="project-link">View repository ↗</span>
               </div>
             </a>
+          </article>
+        </section>
+
+        <section class="content-section" aria-labelledby="experience-section">
+          <h2 class="section-kicker" id="experience-section">03 / Experience</h2>
+          <article class="work-entry" aria-labelledby="experience-heading">
+            <div class="work-header">
+              <div>
+                <h3 id="experience-heading">National Artificial Intelligence Center</h3>
+                <div class="section-meta">Junior AI Engineer, promoted from AI intern after three months</div>
+              </div>
+              <div class="section-date"><time datetime="2025-04">Apr 2025</time> - present</div>
+            </div>
+            <p class="section-copy">I mostly work on language and multimodal systems for Azerbaijani. Recent work has included legal retrieval and re-ranking, long-context model training, document understanding, and synthetic data generation.</p>
+          </article>
+          <article class="work-entry" aria-labelledby="icube-heading">
+            <div class="work-header">
+              <div>
+                <h3 id="icube-heading">ICube Laboratory, University of Strasbourg</h3>
+                <div class="section-meta">Research Assistant</div>
+              </div>
+              <div class="section-date"><time datetime="2025-02">Feb</time> - <time datetime="2025-05">May 2025</time></div>
+            </div>
+            <p class="section-copy">The team studied self-supervised pretraining for satellite image time series and needed PRESTO as a baseline on the S2-Agri100 crop-classification dataset. I adapted PRESTO's embeddings and preprocessing to the dataset's inputs and evaluated pretrained and randomly initialized versions. These baselines are reported in <a href="https://arxiv.org/abs/2506.18587">Saget et al.</a>, ICML 2025 TerraBytes Workshop.</p>
           </article>
         </section>
 
@@ -179,8 +187,93 @@
               <div>
                 <h3>French-Azerbaijani University (UFAZ)</h3>
                 <div class="section-meta">BSc Computer Science, rank 1/40</div>
+                <div class="section-meta">Dual degree with the University of Strasbourg: Licence in Computer Science, awarded with highest honours (Très Bien)</div>
               </div>
               <div class="section-date"><time datetime="2022">2022</time> - <time datetime="2026">2026</time></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section" aria-labelledby="honors-heading">
+          <h2 class="section-kicker" id="honors-heading">05 / Honors &amp; awards</h2>
+          <div class="education-list">
+            <article class="education-row">
+              <div>
+                <h3>Azerbaijan State Programme Scholarship</h3>
+                <div class="section-meta">Full tuition and living costs at Imperial College London</div>
+              </div>
+              <div class="section-date"><time datetime="2026">2026</time></div>
+            </article>
+            <article class="education-row">
+              <div>
+                <h3>DAAD Master's Scholarship</h3>
+                <div class="section-meta">Awarded; declined to attend Imperial College London</div>
+              </div>
+              <div class="section-date"><time datetime="2026">2026</time></div>
+            </article>
+            <article class="education-row">
+              <div>
+                <h3>Kaggle Silver Medal</h3>
+                <div class="section-meta">Biohub Cell Tracking During Development, 184 / 3,947 teams</div>
+              </div>
+              <div class="section-date"><time datetime="2026-10">Oct 2026</time></div>
+            </article>
+            <article class="education-row">
+              <div>
+                <h3>Kaggle Silver Medal</h3>
+                <div class="section-meta">ROGII Wellbore Geology Prediction, 43 / 6,125 teams</div>
+              </div>
+              <div class="section-date"><time datetime="2026-08">Aug 2026</time></div>
+            </article>
+            <article class="education-row">
+              <div>
+                <h3>First Place</h3>
+                <div class="section-meta">Elsevier Azerbaijan Engineering Competition, 1 / 167 students</div>
+              </div>
+              <div class="section-date"><time datetime="2026-05">May 2026</time></div>
+            </article>
+            <article class="education-row">
+              <div>
+                <h3>Honorable Mention</h3>
+                <div class="section-meta">ICPC Northern Eurasia Finals</div>
+              </div>
+              <div class="section-date"><time datetime="2025-12">Dec 2025</time></div>
+            </article>
+            <article class="education-row">
+              <div>
+                <h3>Second Place</h3>
+                <div class="section-meta">Azercell Cybersecurity Hackathon</div>
+              </div>
+              <div class="section-date"><time datetime="2025-10">Oct 2025</time></div>
+            </article>
+            <article class="education-row">
+              <div>
+                <h3>Bronze Medal</h3>
+                <div class="section-meta">Azerbaijan National Physics Olympiad</div>
+              </div>
+              <div class="section-date"><time datetime="2022">2022</time></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section" aria-labelledby="mentoring-heading">
+          <h2 class="section-kicker" id="mentoring-heading">06 / Mentoring</h2>
+          <div class="education-list">
+            <article class="education-row">
+              <div>
+                <h3>Confronting Inequality in Education (CIE), Imperial College London</h3>
+                <div class="section-meta">Mentor</div>
+                <p class="row-copy">I mentor a Year 12 student from an under-represented background who is interested in science and engineering. I guide the student's scientific poster for Imperial's showcase and support their university applications.</p>
+              </div>
+              <div class="section-date"><time datetime="2026-12">Dec 2026</time> - present</div>
+            </article>
+            <article class="education-row">
+              <div>
+                <h3>Data Science Club, UFAZ</h3>
+                <div class="section-meta">President</div>
+                <p class="row-copy">I organized student Kaggle competitions and mentored four first-year students.</p>
+              </div>
+              <div class="section-date"><time datetime="2025">2025</time> - <time datetime="2026">2026</time></div>
             </article>
           </div>
         </section>
